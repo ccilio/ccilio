@@ -1,7 +1,7 @@
 ## Gabriel Cecilio Menezes
 
 <div>
-Estudante de Engenharia de Software na UTFPR, focado em desenvolvimento Back-end e Full Stack. Construo APIs REST, sistemas web e automações utilizando principalmente TypeScript (Node.js/NestJS), Java (Spring), React e PostgreSQL. Busco oportunidades de estágio ou posição júnior para atuar em projetos reais com foco em código limpo, arquitetura escalável e boas práticas de engenharia.
+Graduando em Engenharia de Software pela UTFPR, com foco em desenvolvimento Back-end e Full Stack. Projeto e construo APIs REST, aplicações web e automações utilizando TypeScript (Node.js/NestJS), Java (Spring), React e PostgreSQL. Aberto a oportunidades de estágio ou desenvolvedor júnior para contribuir em produtos reais, com atenção à arquitetura, manutenibilidade e qualidade de código.
 </div>
 
 ## Tecnologias
